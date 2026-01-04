@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="practice_one.css">
+</head>
+<body>
+    <header>
+        <h1>HTML Complete Lerning Guide (Pure HTML-No CSS)</h1> 
+    </br>
+    <h4>Iss page mein HTML ke saare importnt concepts hain - Sirf HTML!</h4>
+    </header>
+
+    </header>
+    <hr>
+
+    <nav style="background-color: rgb(244, 222, 152);">
+        <h1 >Quick <span class="special">Navigation:</span></h1>
+        <ul>
+            <li><a href="#">headings</a></li>
+            <li><a href="#">TextFormatting</a></li>
+            <li><a href="#">List</a></li>
+            <li><a href="#">Links</a></li>
+            <li><a href="#">Images</a></li>
+            <li><a href="#">Tables</a></li>
+            <li><a href="#">Forms</a></li>
+            <li><a href="#">Media</a></li>
+            <li><a href="#">SemanticHTML</a></li>
+            
+        </ul>
+    </nav>
+    <hr>
+
+    <section class="top">
+        <h2>1.Headings</h1>
+            <h1>Heading 1 </h1>
+            <h2>Heading 2</h2>
+            <h3>Heading 3</h3>
+            <h4>Heading 4</h4>
+            <h5>Heading 5</h5>
+            <h6>Heading 6</h6>
+
+            <p><span class="special">NOte </span> : H1 se H6 headings hote hain.H1 sabse important aur H6 sabse kam important. </p>
+    </section>
+<hr>
+
+<section>
+    <h1>2.Paragraph aur Line Breakes</h1>
+    <p>Yeh ek Paragraph hai.Paragraph tag se hum text jo organize karte hain.</p>
+<p>Yeh doosra paragraph hai. Har paragraph apne aap naya line mein start hota hai.</p>
+<p>Line break ka example: </br>
+Yeh line break ke baad ka text hai </br>
+Ek aur line break</p>
+
+</section>
+<section id="text">
+        <h2>3. Text Formatting (Likhai ka Style)</h2>
+
+        <p>Yeh ek <strong>bold text</strong> hai (strong tag se - important)</p>
+
+        <p>Yeh ek <b>bold text</b> hai (b tag se - sirf styling)</p>
+
+        <p>Yeh ek <em>italic text</em> hai (em tag se - emphasis)</p>
+
+        <p>Yeh ek <i>italic text</i> hai (i tag se - sirf styling)</p>
+
+        <p>Yeh ek <mark>highlighted text</mark> hai</p>
+
+        <p>Yeh ek <small>chhota text</small> hai</p>
+
+        <p>Yeh ek <del>kataa hua text (deleted)</del> hai</p>
+
+        <p>Yeh ek <ins>underlined text (inserted)</ins> hai</p>
+
+        <p>Subscript: H<sub>2</sub>O (paani ka formula)</p>
+
+        <p>Superscript: X<sup>2</sup> + Y<sup>2</sup> (power/exponent)</p>
+
+        <p><s>Strike through text</s></p>
+
+        <p><u>Underlined text</u></p>
+
+        <blockquote>"Yeh ek quote hai jo kisi aur ne bola" - Famous Person</blockquote>
+
+        <p>Code dikhane ke liye: <code>console.log("Hello World")</code></p>
+
+        <pre>
+    Yeh pre-formatted text hai
+    Isme saari spaces aur
+    line breaks maintain hote hain
+    Exactly jaise likhe hain
+        </pre>
+
+        <p>Keyboard input: Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy</p>
+
+        <p>Sample output: <samp>Error 404: Page not found</samp></p>
+
+        <p>Variable: <var>x</var> = 10</p>
+
+        <hr>
+    </section>
+
+    <section>
+        <h1>4.Lists</h1>
+<h2>A. Unordered LIst (BUllet points):</h2>
+<ul>
+    <li>Apple</li>
+    <li>Banana</li>
+    <li>Orange</li>
+    <li>Mango</li>
+</ul>
+<h2>B.Ordered List (Number )</h2>
+<ol type="1">
+    <li>pehla steps</li>
+    <li>2nd steps</li>
+    <li>3rd step</li>
+    <li>4th steps</li>
+</ol>
+
+<h2>C. ordered List( with type attributes)</h2>
+
+<ol type="A">
+    <li>type A(capitals leeter)</li>
+    <li>2nd item</li>
+</ol>
+<ol type="a">
+    <li>type a (small letters)</li>
+    <li>2nd item</li>
+</ol>
+
+<ol type="I">
+    <li>Type I(romans)</li>
+    <li>2nd item</li>
+
+</ol>
+
+<h2>D.Description List(term aur defintion): </h2>
+<dl>
+    <dt><strong>HTML</strong></dt>
+    <dd>HyperText Markup Language - Web pages banane ki language
+</dd>
+
+<dt><strong>CSS</strong></dt>
+    <dd>Cascading Style Sheets - Styling ke liye
+
+</dd>
+
+<dt><strong>javascript</strong></dt>
+    <dd>Programming language - Interactivity ke liye
+
+</dd>
+
+</dl>
+
+<h1>E. Nested Lists(List ke andar list)</h1>
+<ul>
+    <li>Fruits </li>
+    <ul type="circle">
+        <li>Apple</li>
+        <li>Mango</li>
+        <li>Banana</li>
+    </ul>
+    <li>Vegitables</li>
+    <ul type="circle">
+        <li>potato</li>
+        <li>tomato</li>
+        <li>onion</li>
+    </ul>
+    <li>Dairy</li>
+    <ol type="1">
+        <li>Milk</li>
+        <li>cheese</li>
+        <li>Butter</li>
+    </ol>
+</ul>
+
+<hr>
+    </section>
+
+    <section id="5">
+        <h2>5. Links (Hyperlinks / Jodne wale Rasste)</h2>
+        <p><a href="https://www.google.com">Google pe jao (Same tab mein)</a></p>
+        <p><a href="https://www.google.com" target="_blank">Google pe jao (Naye tab mein - target="_blank")</a></p>
+        <p><a href="#headings">Is page ke Headings section pe jao (Internal link)</a></p>
+        <p><a href="#top">Page ke top pe jao</a></p>
+        <p><a href="mailto:example@email.com">Email bhejo (Opens email client)</a></p>
+        <p><a href="tel:+919876543210">Phone karo (Mobile mein dial karega)</a></p>
+        <p><a href="https://www.example.com" title="Yeh ek tooltip hai">Hover karo mujh par aur tooltip dekho</a></p>
+        <p><a href="https://www.example.com" download>Download karo (download attribute)</a></p>
+        <hr>
+    </section>
+
+    <section id="6">
+        <h2>6.Images</h2>
+        <h3>Basic Images:</h3>
+        <img src="demo"
+        alt="yeh images load nhi hui to ye text dikhega ",
+        width="400"
+        height="200">
+        <p><em>Note:all attribute zaroori hai-accessibility ke liye aur agar image load na ho </em></p>
+
+        <h2>small image : </h2>
+        <img src="https://tse4.mm.bing.net/th/id/OIP.gRs_qZQgQGJtFRxbBZG8OwHaEX?pid=Api&P=0&h=180" alt="choti images",
+        width="150"
+        height="150">
+
+        <h2>Image as a link (click karne par kahi aur jata hai )</h2>
+        <a href="https://www.google.com" target="_blank">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.9FIiKATaQ0tNuMP3kjjKOwHaE8?pid=Api&P=0&h=180" alt="clicakble img ">
+        </a>
+        <h3>FIGURE with Captions:</h3>
+        <figure>
+            <img src="https://tse4.mm.bing.net/th/id/OIP.KOOipupW_5_J2Yv5CgFH6wHaEK?pid=Api&P=0&h=180" alt="demo">
+            <figcaption>yeh image ka caption hai </figcaption>
+        </figure>
+        <hr>
+
+
+    </section>
+
+    <section id="7">
+        <h2>Basic Table:</h2>
+        
+        <table border="1">
+            <caption><strong>Student Records</strong></caption>
+            <thead>
+            <tr>
+                <th>ROLL NO</th>
+                <th>Name</th>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>1</td>
+                <td>Rahul</td>
+                <td>Math</td>
+                <td>85</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Priya</td>
+                <td>Math</td>
+                <td>98</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Amit</td>
+                <td>Math</td>
+                <td>75</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Sneha</td>
+                <td>hindi</td>
+                <td>88</td>
+            </tr>
+            </tbody>
+            <tfoot>
+            <tr>
+                <td colspan="3"><strong> Marks</strong></td>
+                <td>85.75</td>
+            </tr>
+            </tfoot>
+        </table>
+
+        <h2> Tables with Rowspan and Colspan :</h2>
+        <table border="1">
+            <thead>
+                <th>Name</th>
+                <th colspan="2">Phone Number (2 columns merge)</th>
+
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Raj</td>
+                    <td>12345678</td>
+                    <td>12345678</td>
+                </tr>
+                <tr>
+                    <td rowspan="2">simran(2 rows merage)</td>
+                    <td>9999999999</td>
+                    <td>8888888888</td>
+                    </tr>
+                    <tr>
+                    <td>666666666</td>
+                    <td>555555555</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+
+    </section>
+    <h2>8. FOrms </h2>
+    <form>
+        <fieldset>
+            <legend><strong>Registeration Form</strong></legend>
+            <p>
+                <label for="username">Username :</label>
+                <br>
+                <input type="text" placeholder="apna username likho" id="username">
+            </p>
+            <p>
+                <label for="mail">Email :</label>
+                <br>
+                <input type="text" placeholder="example@email.com" id="mail">
+            </p>
+            <p>
+                <label for="pass">Password</label>
+                <br>
+                <input type="hidden" name="" id="pass" placeholder="strong password">
+            </p>
+
+            <p>
+                <label for="age">Age :</label>
+                <br>
+                <input type="number" min="1" max="100" value="13" id="age">
+                
+            </p>
+
+            <p>
+                <label for="time">Time :</label>
+            <br>
+                <input type="time" id="time" >
+            </p>
+            <p>
+                <label for="color">FAV COLOR</label>
+                <br>
+                <input type="color" id="color">
+            </p>
+            <p>
+                <label for="range">Range (1-100)</label>
+                <br>
+                <input type="range" min="1" max="100">
+            </p>
+
+            <p>
+                <label for="url">
+                    Website URL :
+                </label>
+                <br>
+                <input type="url" placeholder="https://example.com">
+            </p>
+
+            <p>
+                <label for="phone">phone Number:</label>
+                <br>
+                <input type="number" placeholder="897518****">
+            </p>
+
+            <p>
+                <label for="search">Search :</label>
+                <br>
+                <input type="search" id="search" placeholder="search here">
+            </p>
+
+            <p>
+                <label for="gender">Gender :</label>
+                <br>
+                <input type="radio" id="male" name="gender" value="male" checked>
+                <label for="male">MAle</label>
+                <input type="radio" id="Female" name="gender" value="Female">
+                <label for="Female">Female</label>
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">other</label>
+            </p>
+
+            <p>
+                <label for="hobbies">Hobbies (multiply select)</label>
+                <br>
+                <input type="checkbox" name="hobbies1" id="Reading" value="Reading">
+                <label for="Reading">Reading</label>
+<br>
+                <input type="checkbox" name="hobbies2" id="Sports" value="Sports">
+                <label for="Sports">Sports</label>
+<br>
+                <input type="checkbox" name="hobbies3" id="Music" value="Music">
+                <label for="Music">Music</label>
+<br>
+                <input type="checkbox" name="hobbies4" value="Coding" id="Coding">
+                <label for="Coding">Coding</label>
+            </p>
+
+            <p>
+                <label for="country">COUNTRY :</label>
+                <br>
+                <select name="country" id="country" required >
+                    <option value="">--Select country--</option>
+                   <option value=""></option> 
+                   <option value="india">india</option>
+                   <option value="">pakisthan</option>
+                   <option value="">us</option>
+                   <option value="">uk</option>
+                   <option value="">bhutan</option>
+                   <option value="">bangadesh</option>
+                   <option value="">canada</option>
+                </select>
+            </p>
+
+            <p>
+                    <label for="city">City (Multiple select):</label><br>
+                    <select id="city" name="city" multiple size="4">
+                        <option value="mumbai">Mumbai</option>
+                        <option value="delhi">Delhi</option>
+                        <option value="bangalore">Bangalore</option>
+                        <option value="chennai">Chennai</option>
+                        <option value="kolkata">Kolkata</option>
+                    </select>
+                </p>
+
+                <p>
+        <label for="Message/Comments">Message/Comments</label>
+        <br>
+        <textarea id="Message/Comments" name="Message" rows="5" cols="60 " placeholder="apna msg yaha likho "></textarea>
+                </p>
+
+                <p>
+                   <label for="Upload File">Upload File</label>
+                   <br>
+                   <input type="file" id="file" name="file">
+                </p>
+
+                <p>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to terms and conditions</label>
+                </p>
+
+                <p>
+                    <button type="submit">Submit Form</button>
+                    <button type="reset">Reset Form</button>
+                    <input type="button" value="Simple Button" onclick="alert('Button clicked!')">
+                </p>
+            
+
+
+        </fieldset>
+
+    </form>
+
+    <section>
+        <h2>9. Semantic HTML(meanigful tag)</h2>
+        <p>Semantic tags se HTML ka meaning clear hota hai</p>
+        
+<article>
+    <header>
+                <h3>Article Header</h3>
+                <p>Published on: January 3, 2026</p>
+    </header>
+        <p>Yeh ek article hai. Article tag independent content ke liye use hota hai jaise blog post, news article, etc.</p>
+            <footer>
+        <p>Article ka footer - Author: John Doe</p>
+            </footer>
+</article>
+
+<aside>
+        <h4>Aside Section</h4>
+        <p>Yeh side content hai jo main content se thoda related hai lekin separate hai. Jaise sidebar information.</p>
+
+</aside>
+
+        <section>
+            <h4>Generic Section</h4>
+            <p>Section tag generic grouping ke liye use hota hai</p>
+        </section>
+
+
+        <details>
+            <summary><strong>Click karke details dekho (Details/Summary tag)</strong></summary>
+            <p>Yeh hidden content hai jo summary pe click karne par dikhta hai!</p>
+            <p>Accordion jaise functionality ke liye best hai</p>
+        </details>
+        <hr>
+
+    </section>
+
+    <section id="Media">
+        <h1>10.Media Elements (Audio/video)</h1>
+        <h3>video Elements: </h3>
+        <video width="400" controls poster="https://via.placeholder.com/400x200/4169E1/ffffff?text=Video+Poster">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            <source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg">
+            Aapka browser video tag support nahi karta.
+        </video>
+        <p>Controls attribute se play/pause buttons aate hain</p>
+
+        <h3>Audio Element:</h3>
+        <audio controls>
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+            <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+            Aapka browser audio tag support nahi karta.
+        </audio>
+
+        <h3>YouTube Video Embed (iframe):</h3>
+        <iframe width="560" height="315" 
+                src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+        </iframe>
+
+        <h3>Google Maps Embed:</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.11609823277!2d72.74109995709653!3d19.082177513865262!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1234567890" 
+                width="600" 
+                height="250" 
+                frameborder="0" 
+                allowfullscreen="">
+        </iframe>
+        <hr>
+    </section>
+
+<section">
+        <h2>11. Div aur Span (Generic Containers)</h2>
+        
+        <h3>Div - Block Level Element:</h3>
+        <div>
+            <p>Yeh ek DIV hai. Div block-level container hai.</p>
+            <p>Har div naye line mein start hota hai aur puri width leta hai.</p>
+        </div>
+        <div>
+            <p>Yeh doosra div hai</p>
+        </div>
+
+        <h3>Span - Inline Element:</h3>
+        <p>Yeh ek paragraph hai jisme <span>yeh span</span> inline hai. Span apni jagah se content ko wrap karta hai bina naye line mein jaye.</p>
+        <p>Multiple spans: <span>First span</span> aur <span>Second span</span> same line mein hain.</p>
+        <hr>
+    </section>
+
+    <section id="special">
+        <h2>12. Special Characters (HTML Entities)</h2>
+        <p>&lt; Less than symbol (left arrow bracket)</p>
+        <p>&gt; Greater than symbol (right arrow bracket)</p>
+        <p>&amp; Ampersand (&)</p>
+        <p>&quot; Double quote marks</p>
+        <p>&apos; Single quote / Apostrophe</p>
+        <p>&copy; Copyright symbol</p>
+        <p>&reg; Registered trademark</p>
+        <p>&trade; Trademark symbol</p>
+        <p>&#8377; Indian Rupee symbol</p>
+        <p>&euro; Euro symbol</p>
+        <p>&pound; Pound symbol</p>
+        <p>&yen; Yen symbol</p>
+        <p>&cent; Cent symbol</p>
+        <p>&hearts; Heart symbol</p>
+        <p>&spades; Spade symbol</p>
+        <p>&clubs; Club symbol</p>
+        <p>&diams; Diamond symbol</p>
+        <p>&nbsp; Non-breaking space (space jo break nahi hota)</p>
+        <hr>
+    </section>
+
+    <section >
+        <h2>13. HTML5 New Input Types</h2>
+        <form>
+            <p>
+                <label>Month Picker:</label><br>
+                <input type="month" name="month">
+            </p>
+            <p>
+                <label>Week Picker:</label><br>
+                <input type="week" name="week">
+            </p>
+            <p>
+                <label>DateTime Local:</label><br>
+                <input type="datetime-local" name="datetime">
+            </p>
+            <p>
+                <label>Hidden Input (page par nahi dikhta):</label><br>
+                <input type="hidden" name="hidden_value" value="secret_data">
+            </p>
+        </form>
+        <hr>
+    </section>
+
+    <section id="progress">
+        <h2>14. Progress Bar aur Meter</h2>
+        
+        <h3>Progress Bar:</h3>
+        <p>Loading: <progress value="30" max="100">30%</progress> (30% complete)</p>
+        <p>Loading: <progress value="70" max="100">70%</progress> (70% complete)</p>
+        <p>Indeterminate: <progress></progress> (no value attribute)</p>
+
+        <h3>Meter (Gauge):</h3>
+        <p>Disk usage: <meter value="0.3">30%</meter> (Low - 30%)</p>
+        <p>Disk usage: <meter value="0.6">60%</meter> (Medium - 60%)</p>
+        <p>Disk usage: <meter value="0.9">90%</meter> (High - 90%)</p>
+        <p>Score: <meter value="6" min="0" max="10" low="3" high="7" optimum="9">6 out of 10</meter></p>
+        <hr>
+    </section>
+
+        <section id="quotes">
+        <h2>15. Quotations (Quotes)</h2>
+        
+        <h3>Blockquote (Long Quote):</h3>
+        <blockquote cite="https://www.example.com">
+            "Yeh ek lamba quote hai jo blockquote tag mein hai. 
+            Yeh usually indented dikhta hai aur bade quotes ke liye use hota hai."
+        </blockquote>
+
+        <h3>Q Tag (Short Inline Quote):</h3>
+        <p>Einstein ne kaha tha: <q>Imagination is more important than knowledge.</q></p>
+
+        <h3>Cite Tag (Title of Work):</h3>
+        <p>Maine <cite>Harry Potter</cite> book padhi hai.</p>
+
+        <h3>Abbreviation:</h3>
+        <p><abbr title="HyperText Markup Language">HTML</abbr> web pages banane ke liye use hota hai.</p>
+        <p><abbr title="World Wide Web">WWW</abbr> Tim Berners-Lee ne banaya tha.</p>
+        <hr>
+    </section>
+
+    <section id="code">
+        <h2>16. Computer Code Elements</h2>
+        
+        <p>Inline code: <code>let x = 10;</code></p>
+        
+        <p>Code block with pre:</p>
+        <pre><code>
+function greet(name) {
+    console.log("Hello, " + name);
+}
+greet("World");
+        </code></pre>
+
+        <p>Keyboard input: Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save</p>
+        <p>Sample output: <samp>File saved successfully!</samp></p>
+        <p>Variable: The value of <var>pi</var> is approximately 3.14159</p>
+        <hr>
+    </section>
+<section id="addresstime">
+        <h2>17. Address aur Time</h2>
+        
+        <address>
+            <strong>Contact Information:</strong><br>
+            Written by: John Doe<br>
+            Email: <a href="mailto:john@example.com">john@example.com</a><br>
+            Address: 123 Main Street, Mumbai, India<br>
+            Phone: <a href="tel:+919876543210">+91-9876543210</a>
+        </address>
+
+        <p>Article published on: <time datetime="2026-01-03">January 3, 2026</time></p>
+        <p>Event time: <time datetime="2026-01-03T19:00">7:00 PM</time></p>
+        <hr>
+    </section>
+
+    <!-- 18. Horizontal Rules and Comments -->
+    <section id="misc">
+        <h2>18. Miscellaneous Elements</h2>
+        
+        <h3>Horizontal Rule (Line):</h3>
+        <p>Upar line</p>
+        <hr>
+        <p>Neeche line</p>
+
+        <h3>Comments (HTML mein dikhte hain, page par nahi):</h3>
+        <!-- Yeh ek comment hai jo page par nahi dikhega -->
+        <!-- 
+            Multi-line comment
+            Yeh bhi nahi dikhega
+        -->
+        <p>Upar comments hain jo aapko page source mein dikhenge par browser mein nahi</p>
+
+        <h3>Wbr Tag (Word Break Opportunity):</h3>
+        <p>VeryLongWordThat<wbr>CanBreak<wbr>AtThese<wbr>Points<wbr>IfNeeded</p>
+        <hr>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>🎉 Congratulations! 🎉</h2>
+        <p><strong>Aapne HTML ke saare important concepts cover kar liye!</strong></p>
+        <p>Practice karte raho aur naye projects banao!</p>
+        <hr>
+        <address>
+            <p><strong>Contact:</strong></p>
+            <p>Email: <a href="mailto:learn@html.com">learn@html.com</a></p>
+            <p>Website: <a href="https://www.htmllearning.com">www.htmllearning.com</a></p>
+        </address>
+        <p>&copy; 2026 HTML Learning Guide. All rights reserved.</p>
+        <p><small>Last updated: January 3, 2026</small></p>
+    </footer>
+
+
+
+
+
+
+
+
+        
+   
+
+
+
+
+
+
+
+</body>
+</html>
